@@ -1,18 +1,28 @@
 # CKA Labs
 
-Esercizi pratici su Kubernetes mentre preparo la
-certificazione CKA (in studio da dicembre 2026).
+Esercizi pratici di Kubernetes per preparare la certificazione CKA (da dicembre 2026).
 
-Scrivo i file YAML a mano, li provo su un cluster locale
-e annoto cosa ho capito e quali errori ho incontrato.
+## Metodo
+Scrivo i file YAML a mano, li provo su un cluster locale e annoto cosa imparo e gli errori incontrati.
 
 ## Ambiente
-
-- Ubuntu
-- Docker, kubectl, minikube
+Ubuntu 24.04 (WSL2), Docker, kubectl, minikube
 
 ## Esercizi
+| # | Esercizio | Stato |
+|---|-----------|-------|
+| 01 | [Primo Pod con YAML](01-pod-yaml/) | Completato |
 
-| N. | Argomento | Stato |
-|----|-----------|-------|
-| 01 | [Primo Pod con YAML](01-pod-yaml/) | In corso |
+## 01 - Primo Pod
+Pod con un container nginx e le label `app: nginx` e `tier: frontend`.
+
+```bash
+kubectl apply -f 01-pod-yaml/pod.yaml
+kubectl get pods
+```
+Risultato: `1/1 Running`
+
+## Errori incontrati
+- **`apiVersion not set`**: avevo scritto `apiVerions`.
+- **`git push` rifiutato**: il remote era HTTPS; sono passato a SSH.
+- **Password Ubuntu dimenticata** (VM VirtualBox): reimpostata da recovery mode. Chi ha accesso alla console può farlo, quindi contano il controllo degli accessi e la cifratura del disco.
