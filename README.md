@@ -16,8 +16,12 @@ Ubuntu 24.04 (WSL2), Docker, kubectl, minikube
 ## 01 - Primo Pod
 Pod con un container nginx e le label `app: nginx` e `tier: frontend`.
 
+## 02 - Replica Pod
+Replica di un Pod con "selector" e "replicas" stato desiderato.
+
 ```bash
 kubectl apply -f 01-pod-yaml/pod.yaml
+kubectl create -f 02-replicas-yaml/replicas.yaml
 kubectl get pods
 ```
 Risultato: `1/1 Running`
