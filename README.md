@@ -12,7 +12,7 @@ Ubuntu 24.04 (WSL2), Docker, kubectl, minikube
 | # | Esercizio | Stato |
 |---|-----------|-------|
 | 01 | [Primo Pod con YAML](01-pod-yaml/) | Completato |
-
+| 02 | [Replica Pod con YAML](02-replicas-yaml/) | Completato|
 ## 01 - Primo Pod
 Pod con un container nginx e le label `app: nginx` e `tier: frontend`.
 
